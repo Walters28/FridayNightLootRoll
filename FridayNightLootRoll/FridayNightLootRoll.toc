@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Friday Night Loot Roll
+## Notes: Local choice order, roll results, and win tally for WoW Forever.
+## Author: Friday Night
+## Version: 0.1.8
+## IconTexture: Interface\AddOns\FridayNightLootRoll\Media\LootRollIcon
+## SavedVariables: FridayNightLootRollDB
+
+Model.lua
+Window.lua
